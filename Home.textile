@@ -1,6 +1,6 @@
 Welcome to the A01-Thinking-Mindmap wiki!
 
-A01.0001 Mindmap
+A01.0001 Mindmap 
 A01.0002 盧曼卡片編號
 A01.0003 Thinking Map
 A01.0004 機器學習閱讀法
